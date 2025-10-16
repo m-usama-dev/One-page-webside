@@ -1,0 +1,250 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: arial;
+}
+
+header {
+  background-color: rgb(196, 211, 211);
+  display: flex;
+  flex-wrap: wrap;
+  position: fixed;
+  z-index: 99;
+  width: 100%;
+  padding: 20px;
+  justify-content: space-between;
+  font-size: 20px;
+  /* box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px; */
+}
+header ul {
+  display: flex;
+  gap: 55px;
+  flex-wrap: wrap;
+}
+header ul li {
+  list-style-type: none;
+  display: inline-block;
+  cursor: pointer;
+}
+header ul li a:hover {
+  text-decoration: underline;
+  color:brown;
+}
+
+.toggle {
+  display: none;
+}
+@media screen and (max-width: 320px) {
+  li {
+    display: none;
+  }
+  .logo {
+    display: none;
+  }
+  .toggle {
+    display: block;
+  }
+}
+.logo img{
+  margin-top: 0 ;
+  width: 150px;
+  height: 40px;
+  background: transparent;
+}
+
+img {
+  margin-top: 75px;
+  width: 100%;
+  height: 80vh;
+}
+
+.about-container {
+  margin-top: 100px;
+  padding-top: 90px;
+}
+.shoping_box {
+  padding-top: 20px;
+  /* width: 1150px; */
+  /* height: 350px; */
+  display: flex;
+  flex-wrap: wrap;
+  /* flex-direction: row; */
+  justify-content: space-between;
+  justify-self: center;
+  transition: transform 2s ease-in-out;
+  gap: 20px;
+}
+.box {
+  /* width: 210px; */
+  /* height: 350px; */
+  /* border: 1px solid black; */
+  padding-bottom: 20px;
+  display: inline-block;
+  box-shadow: 0.1px 0.1px 6px black;
+  border-radius: 10px;
+}
+#inner {
+  background-image: url("./assets/images/Daal.jpg");
+  background-size: cover;
+  width: 210px;
+  height: 300px;
+  /* border: 1px solid black; */
+  display: inline-block;
+  box-shadow: 0.1px 0.1px 6px black;
+  border-radius: 10px 10px 0 0;
+}
+
+#inner1 {
+  background-image: url("./assets/images/daal-masoor.jpeg");
+  background-size: cover;
+  width: 210px;
+  height: 300px;
+  /* border: 1px solid black; */
+  display: inline-block;
+  box-shadow: 0.1px 0.1px 6px black;
+  border-radius: 10px 10px 0 0;
+}
+
+#inner2 {
+  background-image: url("./assets/images/rice.webp");
+  background-size: cover;
+  width: 210px;
+  height: 300px;
+  /* border: 1px solid black; */
+  display: inline-block;
+  box-shadow: 0.1px 0.1px 6px black;
+  border-radius: 10px 10px 0 0;
+}
+
+#inner3 {
+  background-image: url("./assets/images/Lubya.jpg");
+  background-size: cover;
+  width: 210px;
+  height: 300px;
+  /* border: 1px solid black; */
+  display: inline-block;
+  box-shadow: 0.1px 0.1px 6px black;
+  border-radius: 10px 10px 0 0;
+}
+
+#inner4 {
+  display: flex;
+  background-image: url("./assets/images/driay.webp");
+  background-size: cover;
+  width: 210px;
+  height: 300px;
+  /* border: 1px solid black; */
+  display: inline-block;
+  box-shadow: 0.1px 0.1px 2px black;
+  border-radius: 10px 10px 0 0;
+}
+.shoping_box :hover {
+  transform: scale(1.02);
+}
+
+table td {
+  padding: 30px;
+}
+table th {
+  padding: 30px;
+}
+.table {
+  display: flex;
+  justify-content: center;
+} 
+
+.container {
+  display: flex;
+  justify-content: center;
+}
+
+
+.login {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  padding: 30px 80px 30px 80px;
+  box-shadow: 0.1px 0.1px 7px 0.1px;
+  border-radius: 10px;
+}
+
+p {
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+p input {
+  padding: 7px;
+  border-radius: 5px;
+}
+
+button {
+  width: 90%;
+  padding: 8px;
+  background-color: rgb(7, 7, 113);
+  color: white;
+  font-size: 20px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: rgb(56, 56, 129);
+}
+
+h1 {
+  text-align: center;
+}
+h3{
+  text-align: center;
+}
+h4 {
+  text-align: center;
+}
+.button h1 {
+  text-align: end;
+
+}
+
+a {
+  text-decoration: none;
+}
+
+ .fa-circle-up{
+  font-size: 35px;
+  color: brown;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
+
+footer {
+  font-family: arial;
+  padding: 20PX;
+  background-color: rgb(196, 211, 211);
+  opacity: 0.5;
+}
+.cont {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 250px;
+  padding: 20px;
+}
+
+.social-media a {
+  font-size: 30px;
+}
+.social-media a:hover{
+  font-size: 35px;
+  opacity: none;
+}
+
+.copy-right{
+  padding: 20px;
+  text-align: center;
+}
+
+
